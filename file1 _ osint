@@ -1,0 +1,79 @@
+# 🇻🇳 OSINT NHANH: KIỂM TRA DANH SÁCH BẠN BÈ
+
+**OSINT (Open-Source Intelligence)** là quá trình thu thập và phân tích thông tin từ các nguồn công khai. Một trong những phương pháp đáng chú ý là phân tích mạng lưới quan hệ trên mạng xã hội.
+
+## 01. Danh sách bạn bè tiết lộ điều gì?
+
+Bạn có thể không công khai trường học, nơi làm việc hay các mối quan hệ cá nhân. Nhưng danh sách bạn bè và những người bạn theo dõi đôi khi có thể tiết lộ những manh mối mà bạn không ngờ tới.
+
+- **Trường học:** Nhiều tài khoản công khai cùng nhắc đến một trường, lớp hoặc sự kiện có thể gợi ý về một cộng đồng học tập chung.
+- **Các mối quan hệ:** Những người thường xuyên tương tác hoặc theo dõi lẫn nhau có thể thuộc cùng một nhóm bạn, nhưng điều đó không chứng minh họ quen nhau ngoài đời.
+- **Khu vực sinh sống:** Bài đăng công khai về địa điểm, sự kiện địa phương và mạng lưới quan hệ có thể cung cấp manh mối về khu vực một người thường xuất hiện.
+- **Mối liên hệ gián tiếp:** Bạn bè của bạn bè có thể giúp nhận diện các cộng đồng có liên quan mà bạn chưa từng chú ý.
+
+## 02. Quy trình phân tích nhanh
+
+**Bước 1 — Quan sát:** Xem những thông tin mà tài khoản công khai cho phép truy cập, chẳng hạn danh sách theo dõi hoặc các tương tác hiển thị.
+
+**Bước 2 — Tìm mẫu chung:** Ghi nhận những tài khoản công khai cùng xuất hiện trong các nhóm, sự kiện hoặc nội dung liên quan.
+
+**Bước 3 — Đối chiếu:** So sánh các manh mối độc lập trước khi đưa ra nhận định. Một lượt follow đơn lẻ không đủ để xác định quan hệ, trường học hay nơi ở.
+
+**Bước 4 — Đánh giá độ tin cậy:** Phân biệt rõ giữa dữ kiện đã xác nhận, giả thuyết và thông tin chưa biết. Không biến suy đoán thành kết luận.
+
+## 03. Ví dụ: TikTok
+
+Một tài khoản công khai theo dõi nhiều người cùng xuất hiện trong các video về một trường học. Đây có thể là manh mối để đặt giả thuyết rằng tài khoản có liên quan đến cộng đồng đó.
+
+Tuy nhiên, họ cũng có thể chỉ là người hâm mộ, người xem nội dung hoặc người quen trực tuyến. Cần có bằng chứng công khai độc lập trước khi kết luận.
+
+## 04. Nguyên tắc đạo đức
+
+Chỉ sử dụng thông tin được phép truy cập. Không tìm cách xâm nhập tài khoản, vượt qua cài đặt riêng tư, xác định địa chỉ nhà riêng hoặc lập hồ sơ cá nhân nhằm quấy rối hay theo dõi người khác.
+
+**Câu nhắc nhở:**
+
+> “Bạn có thể giấu thông tin rất kỹ, nhưng chắc gì bạn bè của bạn đã làm vậy.”
+
+---
+
+# 🇬🇧 QUICK OSINT: FRIEND-LIST ANALYSIS
+
+**OSINT (Open-Source Intelligence)** is the process of collecting and analyzing information from publicly accessible sources. One useful technique is examining social connections and interaction patterns.
+
+## 01. What can a friend list reveal?
+
+You may keep your school, workplace, and personal relationships private. However, publicly visible connections and following patterns can sometimes reveal clues you did not expect.
+
+- **School affiliations:** Multiple public accounts referencing the same school, class, or event may indicate a shared educational community.
+- **Relationships:** Repeated interactions or mutual follows may suggest a shared social circle, but they do not prove an offline relationship.
+- **Geographic context:** Public posts about local events, venues, and social networks may provide clues about an area where someone spends time.
+- **Indirect connections:** Friends of friends may help identify related communities that are not immediately obvious.
+
+## 02. A quick analysis workflow
+
+**Step 1 — Observe:** Review information that a public profile makes accessible, such as visible following lists and interactions.
+
+**Step 2 — Identify patterns:** Look for public accounts appearing across the same groups, events, or related content.
+
+**Step 3 — Cross-check:** Compare independent clues before drawing conclusions. A single follow is not enough to establish a relationship, school affiliation, or residence.
+
+**Step 4 — Assess confidence:** Separate verified facts from hypotheses and unknowns. Never present speculation as established fact.
+
+## 03. Example: TikTok
+
+A public account follows several people who appear in videos about the same school. This may suggest a connection to that community.
+
+However, the account owner could simply be a fan, a viewer, or an online acquaintance. Independent public evidence is needed before drawing a conclusion.
+
+## 04. Ethical boundaries
+
+Use only information you are authorized to access. Do not break into accounts, bypass privacy settings, identify private home addresses, or build personal profiles to harass or track individuals.
+
+**Remember:**
+
+> “You can hide your information carefully, but can you be sure your friends have done the same?”
+
+---
+
+**The key OSINT lesson:** A single account may reveal very little. A network of public connections can reveal patterns—but patterns are clues, not proof.
