@@ -1,0 +1,119 @@
+# 🌍 GEOSINT — THE LOCATION HIDDEN IN YOUR PHOTOS
+### 🇻🇳 Bài 02: Địa điểm ẩn trong những bức ảnh
+
+**GEOSINT (Geospatial Intelligence)** là việc phân tích thông tin địa lý từ hình ảnh, video và các dữ liệu liên quan đến địa điểm. Trong môi trường OSINT, đôi khi một bức ảnh tưởng chừng bình thường cũng có thể vô tình tiết lộ nơi bạn đã đến.
+
+## 01. Bạn đang để lộ điều gì?
+
+Nếu bạn có thói quen đăng nhật ký, ảnh đi chơi hoặc những khoảnh khắc đời thường lên mạng xã hội, hãy chú ý đến những chi tiết xuất hiện trong khung hình.
+
+- **Bề mặt phản chiếu:** Gương, kính cửa sổ, màn hình và các bề mặt bóng có thể vô tình ghi lại hình ảnh người chụp hoặc những chi tiết xung quanh.
+- **Kiến trúc:** Kiểu thiết kế, hình dáng cửa ra vào, cách bố trí không gian và mặt tiền có thể là dấu hiệu nhận diện một địa điểm.
+- **Ánh sáng:** Hướng chiếu sáng, màu sắc ánh sáng và bóng đổ có thể cung cấp thêm manh mối khi kết hợp với những dữ kiện khác.
+- **Sàn và vật liệu:** Hoa văn gạch, cách lát sàn, tường trang trí và đồ nội thất có thể giúp phân biệt các địa điểm có vẻ tương tự nhau.
+- **Dữ liệu vị trí:** Một số ảnh có thể chứa siêu dữ liệu EXIF, bao gồm tọa độ GPS nếu thiết bị đã ghi lại chúng.
+
+## 02. Vì sao che mặt vẫn chưa đủ?
+
+Hãy tưởng tượng một người đăng ảnh tại một quán cà phê và che khuôn mặt trước khi chia sẻ.
+
+Khuôn mặt đã bị che, nhưng trong ảnh vẫn còn kiến trúc, sàn lát gạch, cách bố trí bàn ghế, hệ thống đèn và khung cửa sổ. Những chi tiết này vẫn có thể cung cấp manh mối về địa điểm.
+
+Đây là điểm quan trọng: **ẩn danh tính trong ảnh không đồng nghĩa với việc ẩn danh địa điểm.**
+
+Tuy nhiên, một chi tiết riêng lẻ hiếm khi đủ để xác định chính xác một nơi. Việc nhận diện còn phụ thuộc vào chất lượng hình ảnh, nguồn đối chiếu và những dữ kiện độc lập khác.
+
+## 03. Thu hẹp phạm vi địa lý
+
+Một bức ảnh không nhất thiết tiết lộ ngay địa chỉ cụ thể. Thay vào đó, nhiều manh mối có thể giúp thu hẹp phạm vi tìm kiếm.
+
+Ví dụ, ảnh chụp một quán cà phê có thể cung cấp thông tin về phong cách kiến trúc hoặc cách trang trí. Nếu ảnh đồng thời có biển hiệu công khai hay đặc điểm ngoại thất dễ nhận biết, việc xác định địa điểm có thể trở nên đơn giản hơn.
+
+Đừng mặc định rằng mọi người chỉ đi chơi gần nhà. Khoảng cách di chuyển rất khác nhau, vì vậy suy đoán nơi ở từ một địa điểm ghé thăm có thể dẫn đến kết luận sai.
+
+## 04. Công cụ hỗ trợ
+
+Một số công cụ hữu ích cho việc tìm hiểu địa điểm từ hình ảnh công khai:
+
+- **Google Lens:** Tìm hình ảnh tương tự và nhận diện các đặc điểm thị giác.
+- **Google Maps:** Đối chiếu địa điểm công khai, hình ảnh đường phố và thông tin cơ sở kinh doanh.
+- **Street View:** Khi có dữ liệu hỗ trợ, so sánh các đặc điểm ngoại thất nhìn thấy từ đường phố.
+- **EXIF viewers:** Kiểm tra siêu dữ liệu của ảnh mà bạn sở hữu hoặc được phép phân tích.
+
+Các công cụ này chỉ đưa ra kết quả tham khảo. Hình ảnh tương tự không nhất thiết được chụp ở cùng một địa điểm, và dữ liệu vị trí có thể bị thiếu hoặc không chính xác.
+
+## 05. Cách tự bảo vệ mình
+
+- Tránh đăng ảnh theo thời gian thực nếu bạn không muốn người khác biết mình đang ở đâu.
+- Kiểm tra ảnh trước khi đăng, đặc biệt là gương, kính và những chi tiết có thể phản chiếu.
+- Không công khai lịch trình thường xuyên, địa điểm riêng tư hoặc các dấu mốc giúp người khác suy ra thói quen của bạn.
+- Kiểm tra quyền truy cập vị trí và cài đặt chia sẻ ảnh trên thiết bị.
+- Cân nhắc xóa siêu dữ liệu vị trí trước khi chia sẻ ảnh.
+- Chỉ đăng những chi tiết mà bạn cảm thấy an toàn khi người lạ nhìn thấy.
+
+### Lời nhắc
+
+> “Bạn có thể che khuôn mặt trong một bức ảnh, nhưng bạn đã kiểm tra những gì đang phản chiếu phía sau mình chưa?”
+
+**GEOSINT takeaway:** Một bức ảnh có thể tiết lộ nhiều hơn chủ thể mà nó đang chụp. Hãy quan sát toàn bộ khung hình trước khi chia sẻ.
+
+---
+
+# 🌍 GEOSINT — THE LOCATION HIDDEN IN YOUR PHOTOS
+### 🇬🇧 Article 02: The Location Hidden in Your Photos
+
+**GEOSINT (Geospatial Intelligence)** involves analyzing geographic information from images, videos, and other location-related data. In OSINT, an ordinary-looking photograph can sometimes unintentionally reveal where it was taken.
+
+## 01. What might you be revealing?
+
+If you regularly post daily-life updates, travel photos, or casual moments on social media, pay attention to the details in the frame.
+
+- **Reflective surfaces:** Mirrors, windows, screens, and glossy surfaces may unintentionally capture the photographer or surrounding details.
+- **Architecture:** Building design, doorways, spatial layouts, and facades can provide clues about a location.
+- **Lighting:** Light direction, color, and shadows may offer additional clues when combined with other evidence.
+- **Floors and materials:** Tile patterns, flooring layouts, decorative walls, and furniture can help distinguish otherwise similar locations.
+- **Location metadata:** Some photographs contain EXIF metadata, including GPS coordinates if the device recorded them.
+
+## 02. Why is hiding your face not enough?
+
+Imagine someone posting a photograph from a coffee shop and covering their face before sharing it.
+
+Their face is hidden, but the photograph may still show the architecture, tiled floor, furniture arrangement, lighting, and windows. These details can provide clues about the venue.
+
+The important distinction is simple: **hiding your identity in a photograph does not necessarily hide its location.**
+
+However, a single visual clue rarely establishes an exact location. Identification depends on image quality, available reference material, and independent supporting evidence.
+
+## 03. Narrowing the geographic search
+
+A photograph does not necessarily reveal an exact address immediately. Instead, multiple clues may help narrow down the possibilities.
+
+For example, an image of a coffee shop might reveal its architectural style or interior design. If it also contains a publicly visible sign or a distinctive exterior feature, identifying the venue may become easier.
+
+Do not assume that everyone only visits places close to home. People travel different distances, so inferring someone's residence from a single destination can lead to incorrect conclusions.
+
+## 04. Useful tools
+
+Several tools can help analyze publicly available location clues:
+
+- **Google Lens:** Finds visually similar images and recognizes visual features.
+- **Google Maps:** Helps compare public locations, street imagery, and business information.
+- **Street View:** Where available, helps compare visible exterior features.
+- **EXIF viewers:** Inspect metadata in photographs you own or are authorized to analyze.
+
+These tools provide leads, not guarantees. Similar-looking images may come from different places, and location metadata can be missing or inaccurate.
+
+## 05. Protecting your privacy
+
+- Avoid posting location-sensitive photographs in real time.
+- Review mirrors, windows, and other reflective surfaces before sharing images.
+- Avoid publicly exposing private routines, sensitive locations, or repeated patterns that reveal your habits.
+- Review your device's location permissions and photo-sharing settings.
+- Consider removing location metadata before sharing photographs.
+- Share only details you are comfortable allowing strangers to see.
+
+### Final reminder
+
+> “You can hide your face in a photograph, but have you checked what is reflected behind you?”
+
+**GEOSINT takeaway:** A photograph can reveal more than the subject it was meant to capture. Examine the entire frame before sharing it.
